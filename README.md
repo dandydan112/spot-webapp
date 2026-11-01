@@ -1,3 +1,9 @@
+## Demo Video
+
+[![Demo Video](https://img.youtube.com/vi/kOwdi-N6l88/maxresdefault.jpg)](https://youtu.be/kOwdi-N6l88)
+
+[▶ Demo Video](https://youtu.be/kOwdi-N6l88)
+
 #  Spot Demo Webapp
 
 A lightweight web application for controlling and monitoring the **Boston Dynamics Spot** robot using **FastAPI**.  
